@@ -1,0 +1,99 @@
+:root {
+  color-scheme: light;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f7fb;
+  color: #142033;
+}
+
+* { box-sizing: border-box; }
+body { min-height: 100vh; margin: 0; }
+button, a { min-height: 44px; }
+a { color: inherit; }
+
+.starter {
+  width: min(720px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 72px 0;
+}
+
+.starter-brand {
+  margin: 0 0 32px;
+  color: #35517a;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.starter-badge {
+  display: inline-block;
+  margin: 0 0 18px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: #e3f5e9;
+  color: #176536;
+  font-weight: 700;
+}
+
+.starter h1 {
+  margin: 0;
+  font-size: clamp(2.2rem, 8vw, 4.5rem);
+  line-height: 1.02;
+}
+
+.starter-tagline {
+  margin: 18px 0 36px;
+  color: #53657e;
+  font-size: clamp(1.1rem, 3vw, 1.4rem);
+}
+
+.starter-panel {
+  padding: 24px;
+  border: 1px solid #d8e0ec;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 12px 32px rgb(38 57 86 / 8%);
+}
+
+.starter-panel h2 { margin: 0 0 10px; }
+.starter-panel p, .starter-fine { line-height: 1.65; }
+.starter-action { display: inline-flex; align-items: center; margin-top: 8px; padding: 12px 18px; border-radius: 10px; background: #175cd3; color: #fff; font-weight: 700; text-decoration: none; }
+.starter-fine { margin-top: 24px; color: #53657e; }
+:focus-visible { outline: 3px solid #175cd3; outline-offset: 3px; }
+
+.playbook { width: min(760px, calc(100% - 32px)); margin: 0 auto; padding: 48px 0 72px; }
+.pb-progress { height: 7px; overflow: hidden; margin-bottom: 40px; border-radius: 999px; background: #dfe6f1; }
+.pb-progress span { display: block; height: 100%; border-radius: inherit; background: #175cd3; transition: width 180ms ease; }
+.pb-kicker { margin: 0 0 12px; color: #175cd3; font-size: .82rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.playbook h1 { max-width: 650px; margin: 0; font-size: clamp(2rem, 7vw, 3.7rem); line-height: 1.05; }
+.pb-lead { margin: 12px 0 30px; color: #53657e; font-size: 1.1rem; line-height: 1.55; }
+.pb-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.pb-choice { display: flex; gap: 12px; align-items: center; width: 100%; padding: 16px; border: 2px solid #d8e0ec; border-radius: 14px; background: #fff; color: #23344d; font: inherit; font-weight: 700; text-align: left; cursor: pointer; }
+.pb-choice:hover { border-color: #8ca9d2; transform: translateY(-1px); }
+.pb-choice.is-selected { border-color: #175cd3; background: #edf4ff; color: #0e438f; }
+.pb-choice span { color: #175cd3; font-size: 1.1rem; }
+.pb-label { display: block; margin: 0 0 12px; font-weight: 700; line-height: 1.5; }
+.pb-space { margin-top: 24px; }
+.playbook textarea, .pb-other { width: 100%; border: 2px solid #d8e0ec; border-radius: 14px; background: #fff; color: #142033; font: inherit; line-height: 1.55; }
+.playbook textarea { min-height: 150px; padding: 16px; resize: vertical; }
+.pb-other { min-height: 48px; margin-top: 16px; padding: 12px 14px; }
+.pb-hint, .pb-help { color: #61718a; font-size: .9rem; line-height: 1.5; }
+.pb-actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: flex-end; margin-top: 30px; }
+.pb-primary, .pb-secondary { padding: 12px 20px; border-radius: 10px; font: inherit; font-weight: 800; cursor: pointer; }
+.pb-primary { border: 1px solid #175cd3; background: #175cd3; color: white; }
+.pb-primary:disabled { border-color: #aab6c8; background: #aab6c8; cursor: not-allowed; }
+.pb-secondary { border: 1px solid #bec9d8; background: #fff; color: #23344d; }
+.pb-flow { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 24px 0; }
+.pb-flow span { padding: 10px 13px; border-radius: 999px; background: #e8eef8; font-weight: 700; }
+.pb-prompt { min-height: 370px !important; font-family: ui-monospace, SFMono-Regular, Menlo, monospace !important; font-size: .86rem !important; }
+
+@media (max-width: 520px) {
+  .starter { padding: 40px 0; }
+  .playbook { padding-top: 28px; }
+  .pb-progress { margin-bottom: 28px; }
+  .pb-grid { grid-template-columns: 1fr; }
+  .pb-actions { flex-direction: column-reverse; }
+  .pb-primary, .pb-secondary { width: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; } }
